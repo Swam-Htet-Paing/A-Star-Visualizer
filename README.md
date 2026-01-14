@@ -22,7 +22,8 @@ python game2.py
 ```
 
 ## from exe file (Only works for Windows systems)
-unzip the "Exe_file", and run A-Star-Visualizer
+unzip the "Exe_file" (download it here: https://drive.google.com/file/d/1zaL1Xk9LExtaHe9xZ61vn-I7U5Ik7zMH/view?usp=sharing),
+and run A-Star-Visualizer
 
 # How to use the application
 When the GUI appears, left click on any square on the grid to mark a starting point, then left click again on a different square than the start to mark an ending point.
