@@ -13,7 +13,7 @@ Install the latest Python version on your computer from https://www.python.org/d
 
 download the zip file of this repository or clone it using
 ```
-git clone 
+git clone https://github.com/Swam-Htet-Paing/A-Star-Visualizer.git
 ```
 unzip the file and open the file location on command prompt or terminal and run
 ```
